@@ -10,7 +10,7 @@ def index():
         user_input = request.form["message"].lower()
         
         if user_input == "salut":
-            message = "cava"
+            message = "cava 222"
         else:
             message = "error"
 
